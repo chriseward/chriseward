@@ -12,6 +12,7 @@ This is where I keep small, working builds. They show how I approach AI:
 
 ## What's here
 
+- **[research-knowledge-agent](https://github.com/chriseward/research-knowledge-agent)**: a case study of a grounded Copilot Studio agent I took from proof of concept to production, with a reusable build checklist.
 - **[mcp-incident-response-demo](https://github.com/chriseward/mcp-incident-response-demo)**: an MCP server that gives AI agents IT incident tools, with mock data. Runs locally, with an Azure Functions version. Tested in MCP Inspector; designed to connect to Copilot Studio and Claude.
 - **[ai-use-case-triage](https://github.com/chriseward/ai-use-case-triage)**: a Claude skill that triages AI ideas against six governance rules, with a build log and regression results.
 - **[personal-ai-os](https://github.com/chriseward/personal-ai-os)**: how I work with AI day to day. Context lives in plain files I own, and short codes trigger tasks I repeat.
@@ -20,4 +21,3 @@ This is where I keep small, working builds. They show how I approach AI:
 ## Elsewhere
 
 - LinkedIn: [linkedin.com/in/chriseward](https://www.linkedin.com/in/chriseward/)
-- Portfolio: [chriseward.github.io](https://chriseward.github.io)
