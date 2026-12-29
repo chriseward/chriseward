@@ -12,7 +12,7 @@ This is where I keep small, working builds. They show how I approach AI:
 
 ## What's here
 
-- **[mcp-incident-response-demo](https://github.com/chriseward/mcp-incident-response-demo)**: an MCP server that gives AI agents IT incident tools, with mock data. Runs locally, with an Azure Functions version. Tested in VS Code; built to connect to Copilot Studio and Claude.
+- **[mcp-incident-response-demo](https://github.com/chriseward/mcp-incident-response-demo)**: an MCP server that gives AI agents IT incident tools, with mock data. Runs locally, with an Azure Functions version. Tested in MCP Inspector; designed to connect to Copilot Studio and Claude.
 - **[ai-use-case-triage](https://github.com/chriseward/ai-use-case-triage)**: a Claude skill that triages AI ideas against six governance rules, with a build log and regression results.
 - **[personal-ai-os](https://github.com/chriseward/personal-ai-os)**: how I work with AI day to day. Context lives in plain files I own, and short codes trigger tasks I repeat.
 - **[mediamogul](https://github.com/chriseward/mediamogul)**: a self-hostable tracker for movies, TV, games, books and music. Next.js, TypeScript, PostgreSQL and Docker, built with Claude Code.
