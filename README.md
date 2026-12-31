@@ -20,4 +20,5 @@ This is where I keep small, working builds. They show how I approach AI:
 
 ## Elsewhere
 
+- Portfolio: [chriseward.github.io](https://chriseward.github.io/)
 - LinkedIn: [linkedin.com/in/chriseward](https://www.linkedin.com/in/chriseward/)
